@@ -1,0 +1,48 @@
+W rknn-toolkit-lite2 version: 2.3.2
+W Query dynamic range failed. Ret code: RKNN_ERR_MODEL_INVALID. (If it is a static shape RKNN model, please ignore the above warning message.)
+W rknn-toolkit-lite2 version: 2.3.2
+W Query dynamic range failed. Ret code: RKNN_ERR_MODEL_INVALID. (If it is a static shape RKNN model, please ignore the above warning message.)
+W rknn-toolkit-lite2 version: 2.3.2
+W Query dynamic range failed. Ret code: RKNN_ERR_MODEL_INVALID. (If it is a static shape RKNN model, please ignore the above warning message.)
+W rknn-toolkit-lite2 version: 2.3.2
+W Query dynamic range failed. Ret code: RKNN_ERR_MODEL_INVALID. (If it is a static shape RKNN model, please ignore the above warning message.)
+mpp[19521]: mpp_info: mpp version: 520ab553 author: Herman Chen   2025-12-16 fix[sys_cfg]: Fix decoder sys_cfg crash
+mpp[19521]: mpp_info: mpp version: 520ab553 author: Herman Chen   2025-12-16 fix[sys_cfg]: Fix decoder sys_cfg crash
+mpp[19521]: mpp_info: mpp version: 520ab553 author: Herman Chen   2025-12-16 fix[sys_cfg]: Fix decoder sys_cfg crash
+mpp[19521]: mpp_info: mpp version: 520ab553 author: Herman Chen   2025-12-16 fix[sys_cfg]: Fix decoder sys_cfg crash
+mpp[19521]: mpp_info: mpp version: 520ab553 author: Herman Chen   2025-12-16 fix[sys_cfg]: Fix decoder sys_cfg crash
+mpp[19521]: mpp_info: mpp version: 520ab553 author: Herman Chen   2025-12-16 fix[sys_cfg]: Fix decoder sys_cfg crash
+mpp[19521]: mpp_info: mpp version: 520ab553 author: Herman Chen   2025-12-16 fix[sys_cfg]: Fix decoder sys_cfg crash
+mpp[19521]: mpp_info: mpp version: 520ab553 author: Herman Chen   2025-12-16 fix[sys_cfg]: Fix decoder sys_cfg crash
+mpp[19521]: h264d_api: is_avcC=1
+mpp[19521]: H265D_PARSER: extradata is encoded as hvcC format
+mpp[19521]: H265_PARSER_REF: cur_poc 86 Could not find ref with POC 85
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_pixel 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_byte 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch size_total 4512153 - 3760128
+mpp[19521]: H265_PARSER_REF: cur_poc 86 Could not find ref with POC 84
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_pixel 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_byte 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch size_total 4512153 - 3760128
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_pixel 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_byte 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch size_total 4512153 - 3760128
+mpp[19521]: h264d_api: is_avcC=1
+mpp[19521]: H265D_PARSER: extradata is encoded as hvcC format
+mpp[19521]: H265_PARSER_REF: cur_poc 86 Could not find ref with POC 85
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_pixel 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_byte 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch size_total 4512153 - 3760128
+mpp[19521]: H265_PARSER_REF: cur_poc 86 Could not find ref with POC 84
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_pixel 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_byte 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch size_total 4512153 - 3760128
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_pixel 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_byte 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch size_total 4512153 - 3760128
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_pixel 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_byte 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch size_total 4512153 - 3760128
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_pixel 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch h_stride_by_byte 2304 - 1920
+mpp[19521]: mpp_buf_slot: mismatch size_total 4512153 - 3760128

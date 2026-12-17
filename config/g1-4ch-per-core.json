@@ -1,0 +1,66 @@
+{
+  "streams": [
+    {
+      "id": "ch1",
+      "url": "rtsp://10.0.0.1:8554/ch1",
+      "codec": "h264"
+    },
+    {
+      "id": "ch2",
+      "url": "rtsp://10.0.0.1:8554/ch2",
+      "codec": "h264"
+    },
+    {
+      "id": "ch3",
+      "url": "rtsp://10.0.0.1:8554/ch3",
+      "codec": "h265"
+    },
+    {
+      "id": "ch4",
+      "url": "rtsp://10.0.0.1:8554/ch4",
+      "codec": "h265"
+    }
+  ],
+  "model": {
+    "path": "/home/board/models/yolov8n_modelzoo.rknn"
+  },
+  "rule": {
+    "roi": [0.0, 0.0, 1.0, 1.0],
+    "min_score": 0.25,
+    "confirm_hits": 3
+  },
+  "detector": {
+    "conf_threshold": 0.25,
+    "nms_threshold": 0.45,
+    "max_det": 100
+  },
+  "alert": {
+    "webhook_url": "http://10.0.0.1:9000/hook",
+    "timeout_s": 2.0,
+    "cooldown_s": 60.0
+  },
+  "web": {
+    "host": "0.0.0.0",
+    "port": 8090
+  },
+  "npu": {
+    "placement": "per_core",
+    "core_masks": {
+      "ch1": "core0",
+      "ch2": "core1",
+      "ch3": "core2",
+      "ch4": "core0"
+    }
+  },
+  "queues": {
+    "detect": 2,
+    "postprocess": 2,
+    "preview": 2
+  },
+  "detect_fps": 5.0,
+  "preview_fps": 10.0,
+  "decode": {
+    "output_format": "NV12"
+  },
+  "gc_interval_s": 1.0
+}

@@ -1,0 +1,57 @@
+{
+  "fixture_id": "G1-20261218",
+  "generated_at": "2026-12-15T11:07:23+08:00",
+  "ffmpeg_version": "ffmpeg version 4.2.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2019 the FFmpeg developers",
+  "source": {
+    "file": "/home/build/workspace/rk3588/fixtures/source/shibuya_crossing_1080p.webm",
+    "sha256": "b002bee56f416eddcc4dc3fb78079fe1ef4b13d47bf925930ee20a22a7487cde",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Basile Morin / Wikimedia Commons"
+  },
+  "channels": [
+    {
+      "channel": "ch1",
+      "codec": "h264",
+      "file": "/home/build/workspace/rk3588/fixtures/g1-20261218/ch1_h264_1080p25.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "duration_s": 58.0,
+      "sha256": "a3a7967e2a5b2eccf88623ac44343ee2f7a1c1de47f07f558159326b7690721c",
+      "bytes": 28466216
+    },
+    {
+      "channel": "ch2",
+      "codec": "h264",
+      "file": "/home/build/workspace/rk3588/fixtures/g1-20261218/ch2_h264_1080p25.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "duration_s": 58.0,
+      "sha256": "9cb1d54e48bdd11e22e3f7ff5089f0891695a520c7cedf6f8313fa6d8e68caa3",
+      "bytes": 28453889
+    },
+    {
+      "channel": "ch3",
+      "codec": "h265",
+      "file": "/home/build/workspace/rk3588/fixtures/g1-20261218/ch3_h265_1080p25.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "duration_s": 58.0,
+      "sha256": "92a361d740d7ba0a3ea2a45ca5dd46dbacc5b7e2fcab8d9c5dbe8ba92a717125",
+      "bytes": 27668827
+    },
+    {
+      "channel": "ch4",
+      "codec": "h265",
+      "file": "/home/build/workspace/rk3588/fixtures/g1-20261218/ch4_h265_1080p25.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "duration_s": 58.0,
+      "sha256": "951ea5f62092a561a091defac6b2a8b4f45daa23d305427c6000c347597d9bb1",
+      "bytes": 27670477
+    }
+  ]
+}

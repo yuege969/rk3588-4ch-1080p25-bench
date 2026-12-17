@@ -1,0 +1,699 @@
+{
+  "schema_version": 1,
+  "run_id": "g1-4ch-per-core-run3-20261215-140035",
+  "created_at": "2026-12-15T16:00:39.296321+00:00",
+  "duration_s": 7202.893331605,
+  "git_commit": "4d4bf9c",
+  "git_dirty": false,
+  "board": {
+    "hostname": "<board-hostname>",
+    "device_model": "ATK-DLRK3588 Board",
+    "machine": "aarch64",
+    "platform": "Linux-6.1.141-aarch64-with-glibc2.36",
+    "memory_total_mb": 3899.73828125
+  },
+  "kernel": "6.1.141",
+  "rknn_runtime": "2.3.2 (RKNNLite)",
+  "model_fingerprint": "c658696536024d8d23fe01e1da45cf75826a737627d604913560438a580726e1",
+  "fixture_manifest_hash": "5c1dd993dbf3a9bf500d797bca7607fa950d953d7e9e681790e6628a3b7d1b1c",
+  "environment": {
+    "sample_interval_s": 1.0,
+    "temperature_max_c": 30.538,
+    "python": "3.11.2",
+    "gc_interval_s": 1.0,
+    "decode_output_format": "NV12",
+    "diagnostic_env": {}
+  },
+  "command": [
+    "scripts/run_benchmark.py",
+    "--config",
+    "configs/g1-4ch-per-core.json",
+    "--duration-s",
+    "7200",
+    "--warmup-s",
+    "600",
+    "--sample-interval-s",
+    "1",
+    "--label",
+    "g1-4ch-per-core-run3",
+    "--git-commit",
+    "4d4bf9c",
+    "--out-dir",
+    "/home/board/bench/G1-20261218/per-core-run3"
+  ],
+  "raw_csv": "/home/board/bench/G1-20261218/per-core-run3/metrics.csv",
+  "telemetry": "/home/board/bench/G1-20261218/per-core-run3/telemetry.json",
+  "summary": "/home/board/bench/G1-20261218/per-core-run3/summary.json",
+  "result": {
+    "window_s": 6602.892739974,
+    "warmup_s": 600.0,
+    "streams": {
+      "ch1": {
+        "counters": {
+          "detect_rate_dropped": 132001,
+          "preview_enqueued": 65826,
+          "queue_enqueued.postprocess": 33001,
+          "alerts_suppressed": 996,
+          "rule_events": 1096,
+          "preview_frames": 65826,
+          "queue_dequeued.detect": 33001,
+          "preview_rate_dropped": 99176,
+          "queue_dequeued.preview": 65826,
+          "queue_enqueued.preview": 65826,
+          "queue_dequeued.postprocess": 32995,
+          "detect_frames": 32995,
+          "detect_enqueued": 33001,
+          "queue_dropped_oldest.postprocess": 6,
+          "alerts_sent": 100,
+          "queue_enqueued.detect": 33001,
+          "inference_frames": 33001,
+          "frames_received": 165002,
+          "detections": 170371
+        },
+        "detect_fps": 4.9970522465476135,
+        "preview_fps": 9.969266894415615,
+        "queue_dropped_oldest": {
+          "postprocess": 6
+        },
+        "queue_use": {
+          "detect": {
+            "enqueued": 33001,
+            "dequeued": 33001,
+            "dropped_oldest": 0,
+            "drop_ratio": 0.0
+          },
+          "postprocess": {
+            "enqueued": 33001,
+            "dequeued": 32995,
+            "dropped_oldest": 6,
+            "drop_ratio": 0.00018181267234326234
+          },
+          "preview": {
+            "enqueued": 65826,
+            "dequeued": 65826,
+            "dropped_oldest": 0,
+            "drop_ratio": 0.0
+          }
+        },
+        "latency_ms": {
+          "alert_latency_ms": {
+            "count": 110,
+            "window_count": 110,
+            "min": 43.797811,
+            "p50": 71.392133,
+            "p99": 1095.254828,
+            "max": 1151.642363
+          },
+          "detect_latency_ms": {
+            "count": 35984,
+            "window_count": 35984,
+            "min": 32.1054,
+            "p50": 66.088408,
+            "p99": 169.19613,
+            "max": 459.24367
+          },
+          "inference_ms": {
+            "count": 35993,
+            "window_count": 35993,
+            "min": 18.336651,
+            "p50": 26.969852,
+            "p99": 95.000685,
+            "max": 146.689178
+          },
+          "postprocess_ms": {
+            "count": 35984,
+            "window_count": 35984,
+            "min": 7.973424,
+            "p50": 26.106078,
+            "p99": 105.29659,
+            "max": 182.46986
+          },
+          "preprocess_ms": {
+            "count": 35993,
+            "window_count": 35993,
+            "min": 0.733554,
+            "p50": 2.820174,
+            "p99": 21.811944,
+            "max": 88.0052
+          },
+          "preview_encode_ms": {
+            "count": 71793,
+            "window_count": 71793,
+            "min": 4.655662,
+            "p50": 10.525839,
+            "p99": 53.012882,
+            "max": 106.543124
+          },
+          "preview_latency_ms": {
+            "count": 71793,
+            "window_count": 71793,
+            "min": 6.049272,
+            "p50": 14.648339,
+            "p99": 64.928974,
+            "max": 128.938389
+          },
+          "queue_wait_ms.detect": {
+            "count": 35993,
+            "window_count": 35993,
+            "min": 0.046376,
+            "p50": 0.319089,
+            "p99": 6.209691,
+            "max": 81.599122
+          },
+          "queue_wait_ms.postprocess": {
+            "count": 35984,
+            "window_count": 35984,
+            "min": 0.040543,
+            "p50": 0.136211,
+            "p99": 3.81973,
+            "max": 386.125341
+          },
+          "queue_wait_ms.preview": {
+            "count": 71793,
+            "window_count": 71793,
+            "min": 0.058626,
+            "p50": 0.246463,
+            "p99": 4.895999,
+            "max": 64.715144
+          }
+        },
+        "gauges": {
+          "queue_capacity.detect": 2.0,
+          "queue_depth.detect": 0.0,
+          "queue_highwater.detect": 1.0,
+          "queue_capacity.postprocess": 2.0,
+          "queue_depth.postprocess": 0.0,
+          "queue_highwater.postprocess": 2.0,
+          "queue_capacity.preview": 2.0,
+          "queue_depth.preview": 0.0,
+          "queue_highwater.preview": 1.0
+        }
+      },
+      "ch2": {
+        "counters": {
+          "queue_enqueued.preview": 65825,
+          "queue_dequeued.postprocess": 33001,
+          "detect_rate_dropped": 132001,
+          "detect_frames": 33001,
+          "preview_enqueued": 65825,
+          "detect_enqueued": 33001,
+          "queue_enqueued.postprocess": 33001,
+          "alerts_suppressed": 955,
+          "rule_events": 1054,
+          "alerts_sent": 99,
+          "queue_enqueued.detect": 33001,
+          "inference_frames": 33001,
+          "frames_received": 165002,
+          "preview_frames": 65825,
+          "queue_dequeued.detect": 33001,
+          "preview_rate_dropped": 99177,
+          "detections": 170813,
+          "queue_dequeued.preview": 65825
+        },
+        "detect_fps": 4.997960939182233,
+        "preview_fps": 9.969115445643178,
+        "queue_dropped_oldest": {},
+        "queue_use": {
+          "detect": {
+            "enqueued": 33001,
+            "dequeued": 33001,
+            "dropped_oldest": 0,
+            "drop_ratio": 0.0
+          },
+          "postprocess": {
+            "enqueued": 33001,
+            "dequeued": 33001,
+            "dropped_oldest": 0,
+            "drop_ratio": 0.0
+          },
+          "preview": {
+            "enqueued": 65825,
+            "dequeued": 65825,
+            "dropped_oldest": 0,
+            "drop_ratio": 0.0
+          }
+        },
+        "latency_ms": {
+          "alert_latency_ms": {
+            "count": 109,
+            "window_count": 109,
+            "min": 44.537694,
+            "p50": 76.392042,
+            "p99": 174.122092,
+            "max": 183.219483
+          },
+          "detect_latency_ms": {
+            "count": 35993,
+            "window_count": 35993,
+            "min": 32.888053,
+            "p50": 65.815497,
+            "p99": 170.3234,
+            "max": 249.255678
+          },
+          "inference_ms": {
+            "count": 35993,
+            "window_count": 35993,
+            "min": 18.563429,
+            "p50": 27.174477,
+            "p99": 94.901876,
+            "max": 142.067516
+          },
+          "postprocess_ms": {
+            "count": 35993,
+            "window_count": 35993,
+            "min": 8.017181,
+            "p50": 25.798336,
+            "p99": 106.19767,
+            "max": 175.473977
+          },
+          "preprocess_ms": {
+            "count": 35993,
+            "window_count": 35993,
+            "min": 0.729763,
+            "p50": 2.704379,
+            "p99": 22.010174,
+            "max": 101.507672
+          },
+          "preview_encode_ms": {
+            "count": 71798,
+            "window_count": 71798,
+            "min": 4.590038,
+            "p50": 10.501925,
+            "p99": 53.924267,
+            "max": 98.076621
+          },
+          "preview_latency_ms": {
+            "count": 71798,
+            "window_count": 71798,
+            "min": 6.228187,
+            "p50": 14.747789,
+            "p99": 65.573024,
+            "max": 118.245175
+          },
+          "queue_wait_ms.detect": {
+            "count": 35993,
+            "window_count": 35993,
+            "min": 0.040834,
+            "p50": 0.296047,
+            "p99": 5.805057,
+            "max": 66.042105
+          },
+          "queue_wait_ms.postprocess": {
+            "count": 35993,
+            "window_count": 35993,
+            "min": 0.038501,
+            "p50": 0.136211,
+            "p99": 3.608269,
+            "max": 68.250314
+          },
+          "queue_wait_ms.preview": {
+            "count": 71798,
+            "window_count": 71798,
+            "min": 0.059501,
+            "p50": 0.243838,
+            "p99": 4.818125,
+            "max": 63.713657
+          }
+        },
+        "gauges": {
+          "queue_capacity.detect": 2.0,
+          "queue_depth.detect": 0.0,
+          "queue_highwater.detect": 1.0,
+          "queue_capacity.postprocess": 2.0,
+          "queue_depth.postprocess": 0.0,
+          "queue_highwater.postprocess": 1.0,
+          "queue_capacity.preview": 2.0,
+          "queue_depth.preview": 0.0,
+          "queue_highwater.preview": 1.0
+        }
+      },
+      "ch3": {
+        "counters": {
+          "queue_enqueued.preview": 65814,
+          "queue_dequeued.postprocess": 33001,
+          "detect_rate_dropped": 132001,
+          "detect_frames": 33001,
+          "preview_enqueued": 65814,
+          "detect_enqueued": 33001,
+          "queue_enqueued.postprocess": 33001,
+          "alerts_suppressed": 1215,
+          "rule_events": 1316,
+          "alerts_sent": 101,
+          "queue_enqueued.detect": 33001,
+          "inference_frames": 33001,
+          "frames_received": 165002,
+          "preview_frames": 65814,
+          "queue_dequeued.detect": 33001,
+          "preview_rate_dropped": 99188,
+          "detections": 213012,
+          "queue_dequeued.preview": 65814
+        },
+        "detect_fps": 4.997960939182233,
+        "preview_fps": 9.967449509146375,
+        "queue_dropped_oldest": {},
+        "queue_use": {
+          "detect": {
+            "enqueued": 33001,
+            "dequeued": 33001,
+            "dropped_oldest": 0,
+            "drop_ratio": 0.0
+          },
+          "postprocess": {
+            "enqueued": 33001,
+            "dequeued": 33001,
+            "dropped_oldest": 0,
+            "drop_ratio": 0.0
+          },
+          "preview": {
+            "enqueued": 65814,
+            "dequeued": 65814,
+            "dropped_oldest": 0,
+            "drop_ratio": 0.0
+          }
+        },
+        "latency_ms": {
+          "alert_latency_ms": {
+            "count": 111,
+            "window_count": 111,
+            "min": 46.240453,
+            "p50": 80.026112,
+            "p99": 173.289941,
+            "max": 192.500513
+          },
+          "detect_latency_ms": {
+            "count": 36000,
+            "window_count": 36000,
+            "min": 33.597176,
+            "p50": 67.879507,
+            "p99": 150.039342,
+            "max": 220.319783
+          },
+          "inference_ms": {
+            "count": 36000,
+            "window_count": 36000,
+            "min": 18.971775,
+            "p50": 28.808053,
+            "p99": 88.653913,
+            "max": 133.351012
+          },
+          "postprocess_ms": {
+            "count": 36000,
+            "window_count": 36000,
+            "min": 7.92151,
+            "p50": 25.467889,
+            "p99": 95.431985,
+            "max": 153.672343
+          },
+          "preprocess_ms": {
+            "count": 36000,
+            "window_count": 36000,
+            "min": 0.731221,
+            "p50": 3.381934,
+            "p99": 24.137416,
+            "max": 107.726847
+          },
+          "preview_encode_ms": {
+            "count": 71800,
+            "window_count": 71800,
+            "min": 4.301866,
+            "p50": 10.919601,
+            "p99": 54.747704,
+            "max": 121.232104
+          },
+          "preview_latency_ms": {
+            "count": 71800,
+            "window_count": 71800,
+            "min": 5.993556,
+            "p50": 14.97355,
+            "p99": 65.515298,
+            "max": 126.029479
+          },
+          "queue_wait_ms.detect": {
+            "count": 36000,
+            "window_count": 36000,
+            "min": 0.051626,
+            "p50": 0.357298,
+            "p99": 6.580693,
+            "max": 71.303826
+          },
+          "queue_wait_ms.postprocess": {
+            "count": 36000,
+            "window_count": 36000,
+            "min": 0.0385,
+            "p50": 0.139127,
+            "p99": 3.85298,
+            "max": 60.461505
+          },
+          "queue_wait_ms.preview": {
+            "count": 71800,
+            "window_count": 71800,
+            "min": 0.05746,
+            "p50": 0.240629,
+            "p99": 5.012958,
+            "max": 68.507025
+          }
+        },
+        "gauges": {
+          "queue_capacity.detect": 2.0,
+          "queue_depth.detect": 0.0,
+          "queue_highwater.detect": 1.0,
+          "queue_capacity.postprocess": 2.0,
+          "queue_depth.postprocess": 0.0,
+          "queue_highwater.postprocess": 1.0,
+          "queue_capacity.preview": 2.0,
+          "queue_depth.preview": 0.0,
+          "queue_highwater.preview": 1.0
+        }
+      },
+      "ch4": {
+        "counters": {
+          "detect_rate_dropped": 132001,
+          "preview_enqueued": 65824,
+          "queue_enqueued.postprocess": 33001,
+          "alerts_suppressed": 1433,
+          "rule_events": 1534,
+          "preview_frames": 65825,
+          "queue_dequeued.detect": 33001,
+          "preview_rate_dropped": 99178,
+          "queue_dequeued.preview": 65824,
+          "queue_enqueued.preview": 65824,
+          "queue_dequeued.postprocess": 33001,
+          "detect_frames": 33002,
+          "detect_enqueued": 33001,
+          "queue_dropped_oldest.postprocess": 0,
+          "alerts_sent": 101,
+          "queue_enqueued.detect": 33001,
+          "inference_frames": 33001,
+          "frames_received": 165002,
+          "detections": 214395
+        },
+        "detect_fps": 4.99811238795467,
+        "preview_fps": 9.969115445643178,
+        "queue_dropped_oldest": {
+          "postprocess": 0
+        },
+        "queue_use": {
+          "detect": {
+            "enqueued": 33001,
+            "dequeued": 33001,
+            "dropped_oldest": 0,
+            "drop_ratio": 0.0
+          },
+          "postprocess": {
+            "enqueued": 33001,
+            "dequeued": 33001,
+            "dropped_oldest": 0,
+            "drop_ratio": 0.0
+          },
+          "preview": {
+            "enqueued": 65824,
+            "dequeued": 65824,
+            "dropped_oldest": 0,
+            "drop_ratio": 0.0
+          }
+        },
+        "latency_ms": {
+          "alert_latency_ms": {
+            "count": 111,
+            "window_count": 111,
+            "min": 43.322302,
+            "p50": 72.271536,
+            "p99": 136.562954,
+            "max": 1142.815774
+          },
+          "detect_latency_ms": {
+            "count": 35997,
+            "window_count": 35997,
+            "min": 32.302041,
+            "p50": 63.421641,
+            "p99": 143.636264,
+            "max": 358.157245
+          },
+          "inference_ms": {
+            "count": 36000,
+            "window_count": 36000,
+            "min": 18.33915,
+            "p50": 26.118612,
+            "p99": 82.766637,
+            "max": 139.83209
+          },
+          "postprocess_ms": {
+            "count": 35997,
+            "window_count": 35997,
+            "min": 7.680886,
+            "p50": 23.167161,
+            "p99": 92.58648,
+            "max": 170.561098
+          },
+          "preprocess_ms": {
+            "count": 36000,
+            "window_count": 36000,
+            "min": 0.712845,
+            "p50": 3.170178,
+            "p99": 22.605989,
+            "max": 78.766604
+          },
+          "preview_encode_ms": {
+            "count": 71804,
+            "window_count": 71804,
+            "min": 4.724501,
+            "p50": 11.006508,
+            "p99": 56.656917,
+            "max": 89.415648
+          },
+          "preview_latency_ms": {
+            "count": 71804,
+            "window_count": 71804,
+            "min": 6.135315,
+            "p50": 15.648474,
+            "p99": 67.51059,
+            "max": 109.557152
+          },
+          "queue_wait_ms.detect": {
+            "count": 36000,
+            "window_count": 36000,
+            "min": 0.045501,
+            "p50": 0.371881,
+            "p99": 6.565817,
+            "max": 63.609266
+          },
+          "queue_wait_ms.postprocess": {
+            "count": 35997,
+            "window_count": 35997,
+            "min": 0.039959,
+            "p50": 0.125127,
+            "p99": 3.137805,
+            "max": 295.029796
+          },
+          "queue_wait_ms.preview": {
+            "count": 71804,
+            "window_count": 71804,
+            "min": 0.062418,
+            "p50": 0.247046,
+            "p99": 5.166378,
+            "max": 66.812033
+          }
+        },
+        "gauges": {
+          "queue_capacity.detect": 2.0,
+          "queue_depth.detect": 0.0,
+          "queue_highwater.detect": 1.0,
+          "queue_capacity.postprocess": 2.0,
+          "queue_depth.postprocess": 0.0,
+          "queue_highwater.postprocess": 2.0,
+          "queue_capacity.preview": 2.0,
+          "queue_depth.preview": 0.0,
+          "queue_highwater.preview": 2.0
+        }
+      }
+    },
+    "use": {
+      "sample_count": 6601,
+      "window_s": 6599.999,
+      "cpu_pct": {
+        "avg": 49.87687118107162,
+        "max": 56.91158156911582,
+        "min": 43.952095808383234
+      },
+      "npu_core0_pct": {
+        "avg": 14.445235570368126,
+        "max": 17.0,
+        "min": 13.0
+      },
+      "npu_core1_pct": {
+        "avg": 7.177548856233904,
+        "max": 10.0,
+        "min": 5.0
+      },
+      "npu_core2_pct": {
+        "avg": 7.163005605211332,
+        "max": 9.0,
+        "min": 7.0
+      },
+      "npu_mean_pct": {
+        "avg": 9.595263343937894,
+        "max": 11.333333333333334,
+        "min": 8.333333333333334
+      },
+      "memory_used_mb": {
+        "first": 1125.546875,
+        "last": 1204.8984375,
+        "drift_pct": 7.050045116957035
+      },
+      "process_rss_mb": {
+        "first": 512.125,
+        "last": 580.15234375,
+        "drift_pct": 13.283347571393703
+      },
+      "process_vm_hwm_mb_max": 595.8515625,
+      "malloc_arena_mb": {
+        "first": 369.5859375,
+        "last": 397.56640625,
+        "drift_pct": 7.570761198131355
+      },
+      "malloc_uord_mb": {
+        "first": 150.21092224121094,
+        "last": 166.8400115966797,
+        "drift_pct": 11.07049281593885
+      },
+      "temperature_max_c": 30.538
+    },
+    "total_duration_s": 7202.893331605,
+    "steady_window_s": 6602.892739974,
+    "planned_duration_s": 7200.0,
+    "workers_died": false,
+    "interrupted": false,
+    "early_exit": false,
+    "config": {
+      "streams": [
+        "ch1",
+        "ch2",
+        "ch3",
+        "ch4"
+      ],
+      "detect_fps": 5.0,
+      "preview_fps": 10.0,
+      "gc_interval_s": 1.0,
+      "decode_output_format": "NV12",
+      "queue_capacities": {
+        "detect": 2,
+        "postprocess": 2,
+        "preview": 2
+      }
+    }
+  },
+  "placement": {
+    "ch1": "core0",
+    "ch2": "core1",
+    "ch3": "core2",
+    "ch4": "core0"
+  },
+  "config": "/home/board/app-g1fix/configs/g1-4ch-per-core.json",
+  "config_sha256": "a0361afb4723dc5a3bd76d17f3169f66fefad2a8848cd23199cc0bb53a277a31",
+  "fixture_manifest_path": "/home/board/app-g1fix/fixtures/G1-20261218.manifest.json",
+  "model_path": "/home/board/models/yolov8n_modelzoo.rknn",
+  "warmup_s": 600.0,
+  "stdout_log": "/home/board/bench/G1-20261218/per-core-run3/stdout.log",
+  "stderr_log": "/home/board/bench/G1-20261218/per-core-run3/stderr.log",
+  "kernel_log": "/home/board/bench/G1-20261218/per-core-run3/dmesg.log"
+}

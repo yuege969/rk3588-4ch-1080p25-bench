@@ -1,0 +1,609 @@
+{
+  "counters": {
+    "frames_received": 719922,
+    "queue_enqueued.preview": 287195,
+    "preview_enqueued": 287195,
+    "queue_enqueued.detect": 143986,
+    "detect_enqueued": 143986,
+    "queue_dequeued.preview": 287195,
+    "queue_dequeued.detect": 143986,
+    "preview_frames": 287195,
+    "preview_rate_dropped": 432727,
+    "detect_rate_dropped": 575936,
+    "inference_frames": 143986,
+    "queue_enqueued.postprocess": 143986,
+    "queue_dequeued.postprocess": 143974,
+    "detect_frames": 143974,
+    "detections": 837546,
+    "rule_events": 5451,
+    "alerts_sent": 441,
+    "gc_collect_calls": 6821,
+    "gc_objects_collected": 1747888,
+    "alerts_suppressed": 5010,
+    "queue_dropped_oldest.postprocess": 12
+  },
+  "latency_ms": {
+    "alert_latency_ms": {
+      "count": 441,
+      "window_count": 441,
+      "min": 43.322302,
+      "p50": 76.16719,
+      "p99": 192.500513,
+      "max": 1151.642363
+    },
+    "detect_latency_ms": {
+      "count": 143974,
+      "window_count": 143974,
+      "min": 32.1054,
+      "p50": 65.76376,
+      "p99": 159.580621,
+      "max": 459.24367
+    },
+    "inference_ms": {
+      "count": 143986,
+      "window_count": 143986,
+      "min": 18.336651,
+      "p50": 27.269266,
+      "p99": 89.357389,
+      "max": 146.689178
+    },
+    "postprocess_ms": {
+      "count": 143974,
+      "window_count": 143974,
+      "min": 7.680886,
+      "p50": 25.18936,
+      "p99": 99.913613,
+      "max": 182.46986
+    },
+    "preprocess_ms": {
+      "count": 143986,
+      "window_count": 143986,
+      "min": 0.712845,
+      "p50": 3.013259,
+      "p99": 22.675128,
+      "max": 107.726847
+    },
+    "preview_encode_ms": {
+      "count": 287195,
+      "window_count": 287195,
+      "min": 4.301866,
+      "p50": 10.759767,
+      "p99": 54.631247,
+      "max": 121.232104
+    },
+    "preview_latency_ms": {
+      "count": 287195,
+      "window_count": 287195,
+      "min": 5.993556,
+      "p50": 15.008243,
+      "p99": 65.960645,
+      "max": 128.938389
+    },
+    "queue_wait_ms.detect": {
+      "count": 143986,
+      "window_count": 143986,
+      "min": 0.040834,
+      "p50": 0.329589,
+      "p99": 6.351439,
+      "max": 81.599122
+    },
+    "queue_wait_ms.postprocess": {
+      "count": 143974,
+      "window_count": 143974,
+      "min": 0.0385,
+      "p50": 0.134169,
+      "p99": 3.609438,
+      "max": 386.125341
+    },
+    "queue_wait_ms.preview": {
+      "count": 287195,
+      "window_count": 287195,
+      "min": 0.05746,
+      "p50": 0.244421,
+      "p99": 4.987585,
+      "max": 68.507025
+    }
+  },
+  "gauges": {
+    "ch1.queue_capacity.detect": 2.0,
+    "ch1.queue_depth.detect": 0.0,
+    "ch1.queue_highwater.detect": 1.0,
+    "ch1.queue_capacity.postprocess": 2.0,
+    "ch1.queue_depth.postprocess": 0.0,
+    "ch1.queue_highwater.postprocess": 2.0,
+    "ch1.queue_capacity.preview": 2.0,
+    "ch1.queue_depth.preview": 0.0,
+    "ch1.queue_highwater.preview": 1.0,
+    "ch2.queue_capacity.detect": 2.0,
+    "ch2.queue_depth.detect": 0.0,
+    "ch2.queue_highwater.detect": 1.0,
+    "ch2.queue_capacity.postprocess": 2.0,
+    "ch2.queue_depth.postprocess": 0.0,
+    "ch2.queue_highwater.postprocess": 1.0,
+    "ch2.queue_capacity.preview": 2.0,
+    "ch2.queue_depth.preview": 0.0,
+    "ch2.queue_highwater.preview": 1.0,
+    "ch3.queue_capacity.detect": 2.0,
+    "ch3.queue_depth.detect": 0.0,
+    "ch3.queue_highwater.detect": 1.0,
+    "ch3.queue_capacity.postprocess": 2.0,
+    "ch3.queue_depth.postprocess": 0.0,
+    "ch3.queue_highwater.postprocess": 1.0,
+    "ch3.queue_capacity.preview": 2.0,
+    "ch3.queue_depth.preview": 0.0,
+    "ch3.queue_highwater.preview": 1.0,
+    "ch4.queue_capacity.detect": 2.0,
+    "ch4.queue_depth.detect": 0.0,
+    "ch4.queue_highwater.detect": 1.0,
+    "ch4.queue_capacity.postprocess": 2.0,
+    "ch4.queue_depth.postprocess": 0.0,
+    "ch4.queue_highwater.postprocess": 2.0,
+    "ch4.queue_capacity.preview": 2.0,
+    "ch4.queue_depth.preview": 0.0,
+    "ch4.queue_highwater.preview": 2.0
+  },
+  "streams": {
+    "ch1": {
+      "counters": {
+        "frames_received": 179963,
+        "queue_enqueued.preview": 71793,
+        "preview_enqueued": 71793,
+        "queue_enqueued.detect": 35993,
+        "detect_enqueued": 35993,
+        "queue_dequeued.preview": 71793,
+        "queue_dequeued.detect": 35993,
+        "preview_frames": 71793,
+        "preview_rate_dropped": 108170,
+        "detect_rate_dropped": 143970,
+        "inference_frames": 35993,
+        "queue_enqueued.postprocess": 35993,
+        "queue_dequeued.postprocess": 35984,
+        "detect_frames": 35984,
+        "detections": 185771,
+        "rule_events": 1194,
+        "alerts_sent": 110,
+        "alerts_suppressed": 1084,
+        "queue_dropped_oldest.postprocess": 9
+      },
+      "latency_ms": {
+        "alert_latency_ms": {
+          "count": 110,
+          "window_count": 110,
+          "min": 43.797811,
+          "p50": 71.392133,
+          "p99": 1095.254828,
+          "max": 1151.642363
+        },
+        "detect_latency_ms": {
+          "count": 35984,
+          "window_count": 35984,
+          "min": 32.1054,
+          "p50": 66.088408,
+          "p99": 169.19613,
+          "max": 459.24367
+        },
+        "inference_ms": {
+          "count": 35993,
+          "window_count": 35993,
+          "min": 18.336651,
+          "p50": 26.969852,
+          "p99": 95.000685,
+          "max": 146.689178
+        },
+        "postprocess_ms": {
+          "count": 35984,
+          "window_count": 35984,
+          "min": 7.973424,
+          "p50": 26.106078,
+          "p99": 105.29659,
+          "max": 182.46986
+        },
+        "preprocess_ms": {
+          "count": 35993,
+          "window_count": 35993,
+          "min": 0.733554,
+          "p50": 2.820174,
+          "p99": 21.811944,
+          "max": 88.0052
+        },
+        "preview_encode_ms": {
+          "count": 71793,
+          "window_count": 71793,
+          "min": 4.655662,
+          "p50": 10.525839,
+          "p99": 53.012882,
+          "max": 106.543124
+        },
+        "preview_latency_ms": {
+          "count": 71793,
+          "window_count": 71793,
+          "min": 6.049272,
+          "p50": 14.648339,
+          "p99": 64.928974,
+          "max": 128.938389
+        },
+        "queue_wait_ms.detect": {
+          "count": 35993,
+          "window_count": 35993,
+          "min": 0.046376,
+          "p50": 0.319089,
+          "p99": 6.209691,
+          "max": 81.599122
+        },
+        "queue_wait_ms.postprocess": {
+          "count": 35984,
+          "window_count": 35984,
+          "min": 0.040543,
+          "p50": 0.136211,
+          "p99": 3.81973,
+          "max": 386.125341
+        },
+        "queue_wait_ms.preview": {
+          "count": 71793,
+          "window_count": 71793,
+          "min": 0.058626,
+          "p50": 0.246463,
+          "p99": 4.895999,
+          "max": 64.715144
+        }
+      },
+      "gauges": {
+        "queue_capacity.detect": 2.0,
+        "queue_depth.detect": 0.0,
+        "queue_highwater.detect": 1.0,
+        "queue_capacity.postprocess": 2.0,
+        "queue_depth.postprocess": 0.0,
+        "queue_highwater.postprocess": 2.0,
+        "queue_capacity.preview": 2.0,
+        "queue_depth.preview": 0.0,
+        "queue_highwater.preview": 1.0
+      }
+    },
+    "ch2": {
+      "counters": {
+        "frames_received": 179963,
+        "queue_enqueued.preview": 71798,
+        "preview_enqueued": 71798,
+        "queue_enqueued.detect": 35993,
+        "detect_enqueued": 35993,
+        "queue_dequeued.preview": 71798,
+        "queue_dequeued.detect": 35993,
+        "preview_frames": 71798,
+        "preview_rate_dropped": 108165,
+        "detect_rate_dropped": 143970,
+        "inference_frames": 35993,
+        "queue_enqueued.postprocess": 35993,
+        "queue_dequeued.postprocess": 35993,
+        "detect_frames": 35993,
+        "detections": 186259,
+        "rule_events": 1145,
+        "alerts_sent": 109,
+        "alerts_suppressed": 1036
+      },
+      "latency_ms": {
+        "alert_latency_ms": {
+          "count": 109,
+          "window_count": 109,
+          "min": 44.537694,
+          "p50": 76.392042,
+          "p99": 174.122092,
+          "max": 183.219483
+        },
+        "detect_latency_ms": {
+          "count": 35993,
+          "window_count": 35993,
+          "min": 32.888053,
+          "p50": 65.815497,
+          "p99": 170.3234,
+          "max": 249.255678
+        },
+        "inference_ms": {
+          "count": 35993,
+          "window_count": 35993,
+          "min": 18.563429,
+          "p50": 27.174477,
+          "p99": 94.901876,
+          "max": 142.067516
+        },
+        "postprocess_ms": {
+          "count": 35993,
+          "window_count": 35993,
+          "min": 8.017181,
+          "p50": 25.798336,
+          "p99": 106.19767,
+          "max": 175.473977
+        },
+        "preprocess_ms": {
+          "count": 35993,
+          "window_count": 35993,
+          "min": 0.729763,
+          "p50": 2.704379,
+          "p99": 22.010174,
+          "max": 101.507672
+        },
+        "preview_encode_ms": {
+          "count": 71798,
+          "window_count": 71798,
+          "min": 4.590038,
+          "p50": 10.501925,
+          "p99": 53.924267,
+          "max": 98.076621
+        },
+        "preview_latency_ms": {
+          "count": 71798,
+          "window_count": 71798,
+          "min": 6.228187,
+          "p50": 14.747789,
+          "p99": 65.573024,
+          "max": 118.245175
+        },
+        "queue_wait_ms.detect": {
+          "count": 35993,
+          "window_count": 35993,
+          "min": 0.040834,
+          "p50": 0.296047,
+          "p99": 5.805057,
+          "max": 66.042105
+        },
+        "queue_wait_ms.postprocess": {
+          "count": 35993,
+          "window_count": 35993,
+          "min": 0.038501,
+          "p50": 0.136211,
+          "p99": 3.608269,
+          "max": 68.250314
+        },
+        "queue_wait_ms.preview": {
+          "count": 71798,
+          "window_count": 71798,
+          "min": 0.059501,
+          "p50": 0.243838,
+          "p99": 4.818125,
+          "max": 63.713657
+        }
+      },
+      "gauges": {
+        "queue_capacity.detect": 2.0,
+        "queue_depth.detect": 0.0,
+        "queue_highwater.detect": 1.0,
+        "queue_capacity.postprocess": 2.0,
+        "queue_depth.postprocess": 0.0,
+        "queue_highwater.postprocess": 1.0,
+        "queue_capacity.preview": 2.0,
+        "queue_depth.preview": 0.0,
+        "queue_highwater.preview": 1.0
+      }
+    },
+    "ch3": {
+      "counters": {
+        "frames_received": 179998,
+        "queue_enqueued.preview": 71800,
+        "preview_enqueued": 71800,
+        "queue_enqueued.detect": 36000,
+        "detect_enqueued": 36000,
+        "queue_dequeued.preview": 71800,
+        "queue_dequeued.detect": 36000,
+        "preview_frames": 71800,
+        "preview_rate_dropped": 108198,
+        "detect_rate_dropped": 143998,
+        "inference_frames": 36000,
+        "queue_enqueued.postprocess": 36000,
+        "queue_dequeued.postprocess": 36000,
+        "detect_frames": 36000,
+        "detections": 231980,
+        "rule_events": 1433,
+        "alerts_sent": 111,
+        "alerts_suppressed": 1322
+      },
+      "latency_ms": {
+        "alert_latency_ms": {
+          "count": 111,
+          "window_count": 111,
+          "min": 46.240453,
+          "p50": 80.026112,
+          "p99": 173.289941,
+          "max": 192.500513
+        },
+        "detect_latency_ms": {
+          "count": 36000,
+          "window_count": 36000,
+          "min": 33.597176,
+          "p50": 67.879507,
+          "p99": 150.039342,
+          "max": 220.319783
+        },
+        "inference_ms": {
+          "count": 36000,
+          "window_count": 36000,
+          "min": 18.971775,
+          "p50": 28.808053,
+          "p99": 88.653913,
+          "max": 133.351012
+        },
+        "postprocess_ms": {
+          "count": 36000,
+          "window_count": 36000,
+          "min": 7.92151,
+          "p50": 25.467889,
+          "p99": 95.431985,
+          "max": 153.672343
+        },
+        "preprocess_ms": {
+          "count": 36000,
+          "window_count": 36000,
+          "min": 0.731221,
+          "p50": 3.381934,
+          "p99": 24.137416,
+          "max": 107.726847
+        },
+        "preview_encode_ms": {
+          "count": 71800,
+          "window_count": 71800,
+          "min": 4.301866,
+          "p50": 10.919601,
+          "p99": 54.747704,
+          "max": 121.232104
+        },
+        "preview_latency_ms": {
+          "count": 71800,
+          "window_count": 71800,
+          "min": 5.993556,
+          "p50": 14.97355,
+          "p99": 65.515298,
+          "max": 126.029479
+        },
+        "queue_wait_ms.detect": {
+          "count": 36000,
+          "window_count": 36000,
+          "min": 0.051626,
+          "p50": 0.357298,
+          "p99": 6.580693,
+          "max": 71.303826
+        },
+        "queue_wait_ms.postprocess": {
+          "count": 36000,
+          "window_count": 36000,
+          "min": 0.0385,
+          "p50": 0.139127,
+          "p99": 3.85298,
+          "max": 60.461505
+        },
+        "queue_wait_ms.preview": {
+          "count": 71800,
+          "window_count": 71800,
+          "min": 0.05746,
+          "p50": 0.240629,
+          "p99": 5.012958,
+          "max": 68.507025
+        }
+      },
+      "gauges": {
+        "queue_capacity.detect": 2.0,
+        "queue_depth.detect": 0.0,
+        "queue_highwater.detect": 1.0,
+        "queue_capacity.postprocess": 2.0,
+        "queue_depth.postprocess": 0.0,
+        "queue_highwater.postprocess": 1.0,
+        "queue_capacity.preview": 2.0,
+        "queue_depth.preview": 0.0,
+        "queue_highwater.preview": 1.0
+      }
+    },
+    "ch4": {
+      "counters": {
+        "frames_received": 179998,
+        "queue_enqueued.preview": 71804,
+        "preview_enqueued": 71804,
+        "queue_enqueued.detect": 36000,
+        "detect_enqueued": 36000,
+        "queue_dequeued.preview": 71804,
+        "queue_dequeued.detect": 36000,
+        "preview_frames": 71804,
+        "preview_rate_dropped": 108194,
+        "detect_rate_dropped": 143998,
+        "inference_frames": 36000,
+        "queue_enqueued.postprocess": 36000,
+        "queue_dequeued.postprocess": 35997,
+        "detect_frames": 35997,
+        "detections": 233536,
+        "rule_events": 1679,
+        "alerts_sent": 111,
+        "alerts_suppressed": 1568,
+        "queue_dropped_oldest.postprocess": 3
+      },
+      "latency_ms": {
+        "alert_latency_ms": {
+          "count": 111,
+          "window_count": 111,
+          "min": 43.322302,
+          "p50": 72.271536,
+          "p99": 136.562954,
+          "max": 1142.815774
+        },
+        "detect_latency_ms": {
+          "count": 35997,
+          "window_count": 35997,
+          "min": 32.302041,
+          "p50": 63.421641,
+          "p99": 143.636264,
+          "max": 358.157245
+        },
+        "inference_ms": {
+          "count": 36000,
+          "window_count": 36000,
+          "min": 18.33915,
+          "p50": 26.118612,
+          "p99": 82.766637,
+          "max": 139.83209
+        },
+        "postprocess_ms": {
+          "count": 35997,
+          "window_count": 35997,
+          "min": 7.680886,
+          "p50": 23.167161,
+          "p99": 92.58648,
+          "max": 170.561098
+        },
+        "preprocess_ms": {
+          "count": 36000,
+          "window_count": 36000,
+          "min": 0.712845,
+          "p50": 3.170178,
+          "p99": 22.605989,
+          "max": 78.766604
+        },
+        "preview_encode_ms": {
+          "count": 71804,
+          "window_count": 71804,
+          "min": 4.724501,
+          "p50": 11.006508,
+          "p99": 56.656917,
+          "max": 89.415648
+        },
+        "preview_latency_ms": {
+          "count": 71804,
+          "window_count": 71804,
+          "min": 6.135315,
+          "p50": 15.648474,
+          "p99": 67.51059,
+          "max": 109.557152
+        },
+        "queue_wait_ms.detect": {
+          "count": 36000,
+          "window_count": 36000,
+          "min": 0.045501,
+          "p50": 0.371881,
+          "p99": 6.565817,
+          "max": 63.609266
+        },
+        "queue_wait_ms.postprocess": {
+          "count": 35997,
+          "window_count": 35997,
+          "min": 0.039959,
+          "p50": 0.125127,
+          "p99": 3.137805,
+          "max": 295.029796
+        },
+        "queue_wait_ms.preview": {
+          "count": 71804,
+          "window_count": 71804,
+          "min": 0.062418,
+          "p50": 0.247046,
+          "p99": 5.166378,
+          "max": 66.812033
+        }
+      },
+      "gauges": {
+        "queue_capacity.detect": 2.0,
+        "queue_depth.detect": 0.0,
+        "queue_highwater.detect": 1.0,
+        "queue_capacity.postprocess": 2.0,
+        "queue_depth.postprocess": 0.0,
+        "queue_highwater.postprocess": 2.0,
+        "queue_capacity.preview": 2.0,
+        "queue_depth.preview": 0.0,
+        "queue_highwater.preview": 2.0
+      }
+    }
+  }
+}
